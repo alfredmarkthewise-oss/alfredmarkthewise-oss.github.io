@@ -1,0 +1,10 @@
+{
+  "name": "Cascade & Coal",
+  "short_name": "Cascade & Coal",
+  "description": "Wood-fire steakhouse on Capitol Hill, Seattle.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0C0A09",
+  "theme_color": "#0C0A09",
+  "icons": [{ "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any" }]
+}

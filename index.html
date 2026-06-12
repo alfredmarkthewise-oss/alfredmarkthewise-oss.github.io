@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cascade &amp; Coal — Wood-fire Steakhouse. Capitol Hill, Seattle.</title>
+  <meta name="description" content="Cascade &amp; Coal is a wood-fire steakhouse on Capitol Hill, Seattle. Dry-aged beef, named-ranch sourcing, and PNW seasonal accompaniments.">
+  <meta name="keywords" content="steakhouse Capitol Hill, Seattle steakhouse, wood-fire steakhouse Seattle, dry-aged beef Seattle, Wagyu Seattle, gluten-free steakhouse Seattle, fine dining Capitol Hill">
+  <meta name="author" content="Cascade &amp; Coal">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://cascade-and-coal.vercel.app/">
+  <meta name="theme-color" content="#0C0A09">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:site_name" content="Cascade &amp; Coal">
+  <meta property="og:title" content="Cascade &amp; Coal — Wood-fire Steakhouse. Capitol Hill, Seattle.">
+  <meta property="og:description" content="Dry-aged beef, named-ranch sourcing, and Pacific Northwest seasonal accompaniments. Reservations on Capitol Hill.">
+  <meta property="og:url" content="https://cascade-and-coal.vercel.app/">
+  <meta property="og:image" content="https://cascade-and-coal.vercel.app/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cascade &amp; Coal — Wood-fire Steakhouse. Capitol Hill, Seattle.">
+  <meta name="twitter:description" content="Dry-aged beef, named-ranch sourcing, and Pacific Northwest seasonal accompaniments.">
+  <meta name="twitter:image" content="https://cascade-and-coal.vercel.app/og-image.jpg">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <!-- ── JSON-LD ENTITY GRAPH (GEO/SEO/AEO) ──────────────────────────────
+       Demo note: this is a fictional restaurant. address, hours, cuisine,
+       menu & prices are part of the demo content; aggregateRating and the
+       sameAs listing URLs are DEMO PLACEHOLDERS — for a real client these
+       must be the restaurant's real Google Business / Yelp / reviews. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Restaurant",
+        "@id": "https://cascade-and-coal.vercel.app/#restaurant",
+        "name": "Cascade & Coal",
+        "description": "Wood-fire steakhouse on Capitol Hill, Seattle. Dry-aged beef, named-ranch sourcing, and Pacific Northwest seasonal accompaniments.",
+        "url": "https://cascade-and-coal.vercel.app/",
+        "image": "https://cascade-and-coal.vercel.app/og-image.jpg",
+        "logo": "https://cascade-and-coal.vercel.app/favicon.svg",
+        "telephone": "+1-206-555-0142",
+        "email": "hello@cascadeandcoal.com",
+        "servesCuisine": ["Steakhouse", "Pacific Northwest", "American"],
+        "priceRange": "$$$",
+        "currenciesAccepted": "USD",
+        "paymentAccepted": "Cash, Credit Card",
+        "acceptsReservations": "https://resy.com",
+        "menu": "https://cascade-and-coal.vercel.app/#menu",
+        "hasMenu": { "@id": "https://cascade-and-coal.vercel.app/#dinner-menu" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1418 East Pine Street",
+          "addressLocality": "Seattle",
+          "addressRegion": "WA",
+          "postalCode": "98122",
+          "addressCountry": "US"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 47.6151, "longitude": -122.3162 },
+        "hasMap": "https://maps.google.com/?q=1418+East+Pine+Street+Seattle+WA+98122",
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday", "Thursday"], "opens": "17:00", "closes": "22:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "17:00", "closes": "23:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "16:00", "closes": "21:00" }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/cascadeandcoal",
+          "https://www.resy.com/cities/sea"
+        ],
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "214" },
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://resy.com",
+            "inLanguage": "en-US",
+            "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/IOSPlatform", "http://schema.org/AndroidPlatform"]
+          },
+          "result": { "@type": "FoodEstablishmentReservation", "name": "Reserve a table" }
+        },
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "Accepts Reservations", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Full Bar", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Gluten-Free Options", "value": true }
+        ]
+      },
+      {
+        "@type": "Menu",
+        "@id": "https://cascade-and-coal.vercel.app/#dinner-menu",
+        "name": "Signature Menu",
+        "inLanguage": "en-US",
+        "hasMenuSection": [{
+          "@type": "MenuSection",
+          "name": "Featured Cuts",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Cascade Bavette", "description": "Snake River Farms American Wagyu, nettle salsa verde, charred shallot, bone marrow jus, Sea Wolf sourdough. Contains gluten, fish.", "offers": { "@type": "Offer", "price": "72.00", "priceCurrency": "USD" }, "suitableForDiet": [] },
+            { "@type": "MenuItem", "name": "Prime Côte de Boeuf", "description": "Columbia Valley prime, 28-day in-house dry-age, 40 oz bone-in, for two. Chanterelle duxelles, pickled rhubarb, sunchoke gratin. Contains dairy; gluten-free.", "offers": { "@type": "Offer", "price": "185.00", "priceCurrency": "USD" }, "suitableForDiet": ["https://schema.org/GlutenFreeDiet"] },
+            { "@type": "MenuItem", "name": "Grassfed Tenderloin", "description": "Carman Ranch 100% regenerative grassfed, 7 oz center cut, paprika-anchovy butter, celeriac purée, crisp capers. Contains dairy, fish; gluten-free.", "offers": { "@type": "Offer", "price": "82.00", "priceCurrency": "USD" }, "suitableForDiet": ["https://schema.org/GlutenFreeDiet"] },
+            { "@type": "MenuItem", "name": "Wagyu Shortrib", "description": "Snake River Farms American Wagyu, 72-hour coal braise, smoked potato, charred nori butter, wilted pea vine. Contains dairy, soy; gluten-free on request.", "offers": { "@type": "Offer", "price": "68.00", "priceCurrency": "USD" }, "suitableForDiet": ["https://schema.org/GlutenFreeDiet"] },
+            { "@type": "MenuItem", "name": "Coal-Roasted Strip", "description": "Painted Hills prime New York, 14 oz, coal-roasted whole, roasted garlic bone marrow, wilted raab, pickled seabeans. No major allergens; gluten-free and dairy-free.", "offers": { "@type": "Offer", "price": "94.00", "priceCurrency": "USD" }, "suitableForDiet": ["https://schema.org/GlutenFreeDiet"] },
+            { "@type": "MenuItem", "name": "Wagyu Tartare", "description": "Daily American Wagyu cut, served chilled, smoked egg yolk, nori vinaigrette, fried capers, grilled levain. Contains egg, gluten, soy. Served raw.", "offers": { "@type": "Offer", "price": "28.00", "priceCurrency": "USD" }, "suitableForDiet": [] }
+          ]
+        }]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cascade-and-coal.vercel.app/#website",
+        "url": "https://cascade-and-coal.vercel.app/",
+        "name": "Cascade & Coal",
+        "publisher": { "@id": "https://cascade-and-coal.vercel.app/#restaurant" },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://cascade-and-coal.vercel.app/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "Do you take reservations?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — reservations are available via Resy, and walk-ins are welcome at the bar. Dinner is served Wednesday through Sunday." } },
+          { "@type": "Question", "name": "Do you have gluten-free or dairy-free options?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Prime Côte de Boeuf, Grassfed Tenderloin, Wagyu Shortrib and Coal-Roasted Strip are gluten-free as served; the Coal-Roasted Strip is also dairy-free. Use our on-site allergen concierge or ask your server." } },
+          { "@type": "Question", "name": "Are there vegetarian or vegan dishes?", "acceptedAnswer": { "@type": "Answer", "text": "Cascade & Coal is a wood-fire steakhouse built around named-ranch beef, so there are no vegetarian or vegan mains. Our kitchen can often compose a plate of seasonal, fire-roasted sides on request." } },
+          { "@type": "Question", "name": "Where are you located and what are your hours?", "acceptedAnswer": { "@type": "Answer", "text": "1418 East Pine Street, Capitol Hill, Seattle, WA 98122. Hours: Wednesday–Thursday 5–10pm, Friday–Saturday 5–11pm, Sunday 4–9pm. Closed Monday and Tuesday." } },
+          { "@type": "Question", "name": "Do you host private events or large parties?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — for parties of 8 or more, contact us directly at events@cascadeandcoal.com to arrange private dining." } }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cormorant+SC:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* ── TOKENS ─────────────────────────────────────── */
+    :root {
+      --bg:          #0C0A09;
+      --bg-warm:     #100D0B;
+      --bg-section:  #0E0B09;
+      --cream:       #EDE4D8;
+      --cream-dim:   #9A8F82;
+      --cream-faint: #3D342C;
+      --oxblood:     #6B2318;
+      --oxblood-mid: #7C2D1E;
+      --brass:       #C8933A;
+      --brass-dim:   #8A6228;
+      --brass-bright:#E8A840;
+      --ember:       #D95A28;
+      --border:      rgba(240, 220, 190, 0.07);
+      --border-warm: rgba(200, 147, 58, 0.15);
+
+      --font-display: 'Cormorant SC', 'Cormorant Garamond', Georgia, serif;
+      --font-serif:   'Cormorant Garamond', Georgia, serif;
+      --font-ui:      'Inter', system-ui, -apple-system, sans-serif;
+
+      --ease:    cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in: cubic-bezier(0.4, 0, 1, 1);
+    }
+
+    /* ── RESET ───────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--cream);
+      font-family: var(--font-serif);
+      font-size: 1.125rem;
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── NAV ─────────────────────────────────────────── */
+    #nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 1.75rem 2.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background 0.5s var(--ease), padding 0.5s var(--ease),
+                  border-color 0.5s var(--ease);
+      border-bottom: 1px solid transparent;
+    }
+
+    #nav.scrolled {
+      background: rgba(12, 10, 9, 0.93);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      padding: 1.1rem 2.5rem;
+      border-bottom-color: var(--border);
+    }
+
+    .nav-wordmark {
+      font-family: var(--font-display);
+      font-size: 0.8125rem;
+      font-weight: 300;
+      letter-spacing: 0.38em;
+      color: var(--cream);
+    }
+
+    .nav-cta {
+      font-family: var(--font-ui);
+      font-size: 0.625rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--brass);
+      border: 1px solid var(--brass-dim);
+      padding: 0.5rem 1.375rem;
+      transition: background 0.25s, color 0.25s, border-color 0.25s;
+      cursor: pointer;
+    }
+
+    .nav-cta:hover, .nav-cta:focus-visible {
+      background: var(--brass);
+      color: var(--bg);
+      border-color: var(--brass);
+      outline: none;
+    }
+
+    @media (max-width: 480px) {
+      #nav { padding: 1.25rem 1.25rem; }
+      #nav.scrolled { padding: 0.875rem 1.25rem; }
+      .nav-wordmark { font-size: 0.6875rem; letter-spacing: 0.28em; }
+    }
+
+    /* ── HERO ────────────────────────────────────────── */
+    #hero {
+      position: relative;
+      height: 100dvh;
+      min-height: 620px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      overflow: hidden;
+    }
+
+    #hero-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .hero-glow {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 55% at 50% 72%, rgba(107, 35, 24, 0.28) 0%, transparent 70%),
+        radial-gradient(ellipse 90% 65% at 50% 92%, rgba(200, 147, 58, 0.06) 0%, transparent 60%),
+        radial-gradient(ellipse 100% 40% at 50% 100%, rgba(12, 8, 6, 0.8) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .hero-rule-top {
+      width: 1px;
+      height: 56px;
+      background: linear-gradient(to bottom, transparent, rgba(200, 147, 58, 0.5));
+    }
+
+    .hero-h1 { margin: 0; line-height: 0; display: flex; }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .wordmark-svg {
+      width: min(500px, 88vw);
+      height: auto;
+      overflow: visible;
+    }
+
+    .hero-tagline {
+      font-family: var(--font-ui);
+      font-size: 0.625rem;
+      font-weight: 400;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: var(--cream-dim);
+    }
+
+    .hero-divider {
+      width: 36px;
+      height: 1px;
+      background: var(--brass-dim);
+    }
+
+    .cta-btn {
+      display: inline-block;
+      font-family: var(--font-ui);
+      font-size: 0.625rem;
+      font-weight: 500;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--bg);
+      background: var(--brass);
+      padding: 0.9375rem 2.75rem;
+      transition: background 0.3s var(--ease), transform 0.3s var(--ease),
+                  box-shadow 0.3s var(--ease);
+      cursor: pointer;
+    }
+
+    .cta-btn:hover, .cta-btn:focus-visible {
+      background: var(--brass-bright);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(200, 147, 58, 0.2);
+      outline: none;
+    }
+
+    .hero-scroll-indicator {
+      position: absolute;
+      bottom: 2.25rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      z-index: 2;
+      opacity: 0.55;
+    }
+
+    .hero-scroll-indicator span {
+      font-family: var(--font-ui);
+      font-size: 0.5rem;
+      font-weight: 400;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 36px;
+      background: linear-gradient(to bottom, rgba(200, 147, 58, 0.7), transparent);
+      animation: scrollpulse 2.4s ease-in-out infinite;
+    }
+
+    @keyframes scrollpulse {
+      0%, 100% { opacity: 0.4; transform: scaleY(1) translateY(0); }
+      50% { opacity: 1; transform: scaleY(0.7) translateY(-4px); }
+    }
+
+    /* ── SHARED SECTION PRIMITIVES ───────────────────── */
+    .section-pad {
+      padding: clamp(5rem, 10vw, 8.5rem) clamp(1.5rem, 6vw, 5rem);
+    }
+
+    .eyebrow {
+      font-family: var(--font-ui);
+      font-size: 0.5625rem;
+      font-weight: 500;
+      letter-spacing: 0.38em;
+      text-transform: uppercase;
+      color: var(--brass);
+      display: flex;
+      align-items: center;
+      gap: 0.875rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .eyebrow::before {
+      content: '';
+      display: block;
+      width: 20px;
+      height: 1px;
+      background: var(--brass);
+      flex-shrink: 0;
+    }
+
+    /* ── REVEAL ANIMATIONS ───────────────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .d1 { transition-delay: 0.08s; }
+    .d2 { transition-delay: 0.16s; }
+    .d3 { transition-delay: 0.24s; }
+    .d4 { transition-delay: 0.32s; }
+    .d5 { transition-delay: 0.40s; }
+    .d6 { transition-delay: 0.48s; }
+
+    /* ── MENU SECTION ────────────────────────────────── */
+    #menu {
+      background: var(--bg-warm);
+      border-top: 1px solid var(--border);
+    }
+
+    .menu-header {
+      max-width: 560px;
+      margin-bottom: 4rem;
+    }
+
+    .menu-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 300;
+      letter-spacing: 0.06em;
+      line-height: 1.15;
+    }
+
+    .menu-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: clamp(1.5rem, 3vw, 2.75rem);
+    }
+
+    .menu-item {
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-section);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      transition: border-color 0.5s var(--ease), transform 0.5s var(--ease);
+    }
+
+    .menu-item:hover {
+      border-color: var(--border-warm);
+      transform: translateY(-4px);
+    }
+
+    .menu-media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .menu-media video,
+    .menu-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.8s var(--ease);
+    }
+
+    .menu-item:hover .menu-media video,
+    .menu-item:hover .menu-media img {
+      transform: scale(1.04);
+    }
+
+    .menu-media::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, transparent 55%, rgba(12, 10, 9, 0.55) 100%);
+      pointer-events: none;
+    }
+
+    .menu-body {
+      padding: 1.75rem 1.75rem 1.9rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .menu-cut {
+      font-family: var(--font-display);
+      font-size: 1.3125rem;
+      font-weight: 400;
+      letter-spacing: 0.09em;
+      line-height: 1.2;
+      margin-bottom: 0.45rem;
+    }
+
+    .menu-source {
+      font-family: var(--font-ui);
+      font-size: 0.5rem;
+      font-weight: 500;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-bottom: 0.7rem;
+    }
+
+    .menu-desc {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.975rem;
+      font-weight: 300;
+      color: var(--cream-dim);
+      line-height: 1.6;
+    }
+
+    .menu-price-row {
+      margin-top: auto;
+      padding-top: 1.35rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .menu-price-row::before {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+      transform: translateY(-0.3rem);
+    }
+
+    .menu-price {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 300;
+      color: var(--brass);
+      white-space: nowrap;
+    }
+
+    .menu-footnote {
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--font-ui);
+      font-size: 0.5625rem;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--cream-dim);
+    }
+
+    .menu-footnote a {
+      color: var(--brass);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.2s;
+    }
+
+    .menu-footnote a:hover { color: var(--brass-bright); }
+
+    @media (max-width: 720px) {
+      .menu-list { grid-template-columns: 1fr; }
+    }
+
+    /* ── STORY SECTION ───────────────────────────────── */
+    #story {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-top: 1px solid var(--border);
+    }
+
+    .story-left {
+      background: var(--oxblood);
+      padding: clamp(4rem, 9vw, 8rem) clamp(1.5rem, 6vw, 5rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .story-left::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 30% 70%, rgba(217, 90, 40, 0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .story-quote {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 5vw, 3.75rem);
+      font-weight: 300;
+      line-height: 1.1;
+      letter-spacing: 0.02em;
+      position: relative;
+      z-index: 1;
+    }
+
+    .story-quote-sub {
+      margin-top: 1.75rem;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.05rem;
+      font-weight: 300;
+      color: rgba(237, 228, 216, 0.6);
+      line-height: 1.6;
+      position: relative;
+      z-index: 1;
+    }
+
+    .story-right {
+      background: var(--bg-section);
+      padding: clamp(4rem, 9vw, 8rem) clamp(1.5rem, 6vw, 5rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    .story-right p {
+      font-size: 1.0625rem;
+      color: var(--cream-dim);
+      max-width: 46ch;
+    }
+
+    .story-right p strong {
+      color: var(--cream);
+      font-weight: 400;
+    }
+
+    @media (max-width: 768px) {
+      #story { grid-template-columns: 1fr; }
+      .story-left { padding: 4rem 1.5rem; }
+      .story-right { padding: 4rem 1.5rem; }
+    }
+
+    /* ── RESERVE SECTION ─────────────────────────────── */
+    #reserve {
+      text-align: center;
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+    }
+
+    .reserve-inner {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .reserve-inner h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 4.5vw, 3.25rem);
+      font-weight: 300;
+      letter-spacing: 0.05em;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+    }
+
+    .reserve-inner .sub {
+      color: var(--cream-dim);
+      font-size: 1.0625rem;
+      max-width: 38ch;
+      margin: 0 auto 2.75rem;
+    }
+
+    .reserve-note {
+      margin-top: 1.5rem;
+      font-family: var(--font-ui);
+      font-size: 0.5625rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cream-dim);
+    }
+
+    .reserve-note a {
+      color: var(--brass);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* ── LOCATION SECTION ────────────────────────────── */
+    #location {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-top: 1px solid var(--border);
+    }
+
+    .location-col {
+      padding: clamp(4rem, 8vw, 7rem) clamp(1.5rem, 6vw, 5rem);
+    }
+
+    .location-col:first-child {
+      border-right: 1px solid var(--border);
+    }
+
+    .location-col h2,
+    .location-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.375rem;
+      font-weight: 300;
+      letter-spacing: 0.1em;
+      margin-bottom: 2rem;
+    }
+
+    address { font-style: normal; }
+
+    .address-lines p {
+      font-family: var(--font-ui);
+      font-size: 0.9375rem;
+      font-weight: 300;
+      color: var(--cream-dim);
+      line-height: 1.9;
+    }
+
+    .directions-link {
+      display: inline-block;
+      margin-top: 1.5rem;
+      font-family: var(--font-ui);
+      font-size: 0.5625rem;
+      font-weight: 500;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--brass);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      transition: color 0.2s;
+    }
+
+    .directions-link:hover { color: var(--brass-bright); }
+
+    .hours-list { list-style: none; }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.875rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hours-row:first-child { border-top: 1px solid var(--border); }
+
+    .day {
+      font-family: var(--font-ui);
+      font-size: 0.5625rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cream-dim);
+    }
+
+    .time {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      font-weight: 300;
+      color: var(--cream);
+    }
+
+    @media (max-width: 768px) {
+      #location { grid-template-columns: 1fr; }
+      .location-col:first-child {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+    }
+
+    /* ── FAQ ─────────────────────────────────────────── */
+    #faq {
+      background: var(--bg-warm);
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-head {
+      text-align: center;
+      max-width: 560px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .faq-head .eyebrow { justify-content: center; }
+
+    .faq-head h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 300;
+      letter-spacing: 0.06em;
+      line-height: 1.15;
+    }
+
+    .faq-list { max-width: 720px; margin: 0 auto; }
+
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item:first-child { border-top: 1px solid var(--border); }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 1.5rem 0;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: 0.03em;
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      transition: color 0.25s;
+    }
+    .faq-item summary:hover { color: var(--brass-bright); }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: '+';
+      color: var(--brass);
+      font-family: var(--font-ui);
+      font-size: 1.4rem;
+      font-weight: 300;
+      flex-shrink: 0;
+      transition: transform 0.35s var(--ease);
+    }
+    .faq-item[open] summary::after { transform: rotate(45deg); }
+
+    .faq-item p {
+      padding: 0 0 1.6rem;
+      color: var(--cream-dim);
+      font-size: 1.0625rem;
+      line-height: 1.7;
+      max-width: 64ch;
+    }
+
+    /* ── FOOTER ──────────────────────────────────────── */
+    footer {
+      padding: 2.5rem clamp(1.5rem, 6vw, 5rem);
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-wm {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 300;
+      letter-spacing: 0.38em;
+      color: var(--cream-faint);
+    }
+
+    .footer-copy {
+      font-family: var(--font-ui);
+      font-size: 0.5rem;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--cream-faint);
+    }
+
+    /* ── MENU CONCIERGE CHAT ─────────────────────────── */
+    .chat-fab {
+      position: fixed;
+      bottom: 1.5rem; right: 1.5rem;
+      z-index: 200;
+      display: flex; align-items: center; gap: 0.6rem;
+      background: var(--brass);
+      color: var(--bg);
+      border: none;
+      cursor: pointer;
+      padding: 0.85rem 1.25rem;
+      border-radius: 999px;
+      font-family: var(--font-ui);
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      transition: transform 0.3s var(--ease), background 0.3s var(--ease), opacity 0.3s var(--ease);
+    }
+
+    .chat-fab:hover, .chat-fab:focus-visible { background: var(--brass-bright); transform: translateY(-2px); outline: none; }
+    .chat-fab svg { width: 16px; height: 16px; }
+    .chat-fab.hidden { opacity: 0; pointer-events: none; transform: scale(0.9); }
+
+    .chat-panel {
+      position: fixed;
+      bottom: 1.5rem; right: 1.5rem;
+      z-index: 201;
+      width: min(384px, calc(100vw - 2rem));
+      height: min(580px, calc(100dvh - 3rem));
+      background: var(--bg-warm);
+      border: 1px solid var(--border-warm);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex; flex-direction: column;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.62);
+      opacity: 0;
+      transform: translateY(18px) scale(0.98);
+      pointer-events: none;
+      transition: opacity 0.38s var(--ease), transform 0.38s var(--ease);
+    }
+
+    .chat-panel.open { opacity: 1; transform: none; pointer-events: auto; }
+
+    .chat-head {
+      padding: 1.1rem 1.3rem;
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem;
+      background: var(--bg-section);
+    }
+    .chat-head h4 { font-family: var(--font-display); font-weight: 400; font-size: 1.1rem; letter-spacing: 0.08em; }
+    .chat-head p { font-family: var(--font-ui); font-size: 0.5rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--brass); margin-top: 0.25rem; }
+    .chat-close { background: none; border: none; color: var(--cream-dim); cursor: pointer; font-size: 1.5rem; line-height: 1; padding: 0.2rem 0.4rem; transition: color 0.2s; }
+    .chat-close:hover, .chat-close:focus-visible { color: var(--cream); outline: none; }
+
+    .chat-log { flex: 1; overflow-y: auto; padding: 1.15rem; display: flex; flex-direction: column; gap: 0.85rem; }
+    .msg { max-width: 86%; padding: 0.72rem 0.92rem; border-radius: 13px; font-family: var(--font-ui); font-size: 0.82rem; font-weight: 300; line-height: 1.55; }
+    .msg.bot { align-self: flex-start; background: rgba(237, 228, 216, 0.05); border: 1px solid var(--border); color: var(--cream); border-bottom-left-radius: 4px; }
+    .msg.user { align-self: flex-end; background: var(--oxblood); color: var(--cream); border-bottom-right-radius: 4px; }
+    .msg strong { color: var(--brass-bright); font-weight: 600; }
+    .msg em { color: var(--cream-dim); }
+    .msg hr { border: none; border-top: 1px solid var(--border); margin: 0.6rem 0; }
+    .msg .tag { display: inline-block; font-family: var(--font-ui); font-size: 0.58rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.12rem 0.45rem; border-radius: 5px; margin: 0.15rem 0.25rem 0.15rem 0; }
+    .msg .tag.warn { background: rgba(217, 90, 40, 0.18); color: #f0a878; border: 1px solid rgba(217, 90, 40, 0.32); }
+    .msg .tag.safe { background: rgba(132, 168, 96, 0.15); color: #aecd8c; border: 1px solid rgba(132, 168, 96, 0.32); }
+
+    .chat-chips { display: flex; flex-wrap: wrap; gap: 0.42rem; padding: 0 1.15rem 0.7rem; }
+    .chip { font-family: var(--font-ui); font-size: 0.62rem; letter-spacing: 0.03em; color: var(--brass); background: none; border: 1px solid var(--brass-dim); border-radius: 999px; padding: 0.45rem 0.8rem; cursor: pointer; transition: background 0.2s, color 0.2s; }
+    .chip:hover, .chip:focus-visible { background: var(--brass); color: var(--bg); outline: none; }
+
+    .chat-input { display: flex; gap: 0.55rem; padding: 0.75rem 1rem 0.85rem; border-top: 1px solid var(--border); }
+    .chat-input input { flex: 1; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 0 1.05rem; height: 44px; color: var(--cream); font-family: var(--font-ui); font-size: 0.82rem; outline: none; transition: border-color 0.2s; }
+    .chat-input input::placeholder { color: var(--cream-faint); }
+    .chat-input input:focus { border-color: var(--brass-dim); }
+    .chat-input button { background: var(--brass); border: none; border-radius: 50%; width: 44px; height: 44px; min-width: 44px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.2s; }
+    .chat-input button:hover, .chat-input button:focus-visible { background: var(--brass-bright); outline: none; }
+    .chat-input button svg { width: 16px; height: 16px; }
+
+    .chat-disclaimer { font-family: var(--font-ui); font-size: 0.54rem; letter-spacing: 0.04em; line-height: 1.5; color: var(--cream-faint); text-align: center; padding: 0 1.1rem 0.7rem; }
+
+    @media (max-width: 480px) {
+      .chat-panel { bottom: 0; right: 0; width: 100vw; height: 100dvh; border-radius: 0; border: none; }
+      .chat-fab { bottom: 1.1rem; right: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── NAV ──────────────────────────────────────── -->
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <span class="nav-wordmark">Cascade &amp; Coal</span>
+    <a href="#reserve" class="nav-cta">Reserve</a>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────── -->
+  <section id="hero" aria-label="Hero — Cascade and Coal">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-rule-top" aria-hidden="true"></div>
+
+      <!-- SVG Wordmark — Carbone/Le Bernardin logic: all-caps SC, wide tracking, rule beneath -->
+      <h1 class="hero-h1">
+        <span class="visually-hidden">Cascade &amp; Coal — Wood-fire Steakhouse on Capitol Hill, Seattle</span>
+      <svg class="wordmark-svg"
+           viewBox="0 0 520 96"
+           xmlns="http://www.w3.org/2000/svg"
+           role="img"
+           aria-hidden="true">
+        <text
+          x="260" y="58"
+          text-anchor="middle"
+          font-family="'Cormorant SC', 'Cormorant Garamond', Georgia, serif"
+          font-weight="300"
+          font-size="32"
+          letter-spacing="18"
+          fill="#EDE4D8"
+          transform="translate(-9,0)">CASCADE &amp; COAL</text>
+        <line x1="100" y1="76" x2="420" y2="76"
+              stroke="#C8933A" stroke-width="0.5" opacity="0.35"/>
+      </svg>
+      </h1>
+
+      <p class="hero-tagline" aria-label="Wood-fire steakhouse. Capitol Hill, Seattle.">
+        Wood-fire steakhouse &ensp;·&ensp; Capitol Hill, Seattle
+      </p>
+      <div class="hero-divider" aria-hidden="true"></div>
+      <a href="#reserve" class="cta-btn">Reserve a Table</a>
+    </div>
+
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ── MENU ─────────────────────────────────────── -->
+  <section id="menu" class="section-pad" aria-labelledby="menu-heading">
+    <div class="menu-header reveal">
+      <p class="eyebrow">Featured Cuts</p>
+      <h2 id="menu-heading">Signature Menu</h2>
+    </div>
+
+    <ul class="menu-list" aria-label="Signature menu items">
+
+      <li class="menu-item reveal d1">
+        <div class="menu-media">
+          <video src="media/01-bavette.mp4" poster="media/01-bavette.jpg"
+                 autoplay muted loop playsinline preload="metadata"
+                 aria-label="Cascade Bavette, slow-motion close-up"></video>
+        </div>
+        <div class="menu-body">
+          <h3 class="menu-cut">CASCADE BAVETTE</h3>
+          <p class="menu-source">Snake River Farms American Wagyu · Alder-smoke finish</p>
+          <p class="menu-desc">Nettle salsa verde, charred shallot, bone marrow jus, Sea Wolf sourdough.</p>
+          <div class="menu-price-row">
+            <span class="menu-price" aria-label="72 dollars">$72</span>
+          </div>
+        </div>
+      </li>
+
+      <li class="menu-item reveal d2">
+        <div class="menu-media">
+          <video src="media/02-cote-de-boeuf.mp4" poster="media/02-cote-de-boeuf.jpg"
+                 autoplay muted loop playsinline preload="metadata"
+                 aria-label="Prime Côte de Boeuf over coals, slow-motion close-up"></video>
+        </div>
+        <div class="menu-body">
+          <h3 class="menu-cut">PRIME CÔTE DE BOEUF</h3>
+          <p class="menu-source">Columbia Valley prime · 28-day in-house dry-age · 40 oz bone-in · For two</p>
+          <p class="menu-desc">Chanterelle duxelles, pickled rhubarb, sunchoke gratin.</p>
+          <div class="menu-price-row">
+            <span class="menu-price" aria-label="185 dollars">$185</span>
+          </div>
+        </div>
+      </li>
+
+      <li class="menu-item reveal d3">
+        <div class="menu-media">
+          <video src="media/03-tenderloin.mp4" poster="media/03-tenderloin.jpg"
+                 autoplay muted loop playsinline preload="metadata"
+                 aria-label="Grassfed Tenderloin with melting butter, slow-motion close-up"></video>
+        </div>
+        <div class="menu-body">
+          <h3 class="menu-cut">GRASSFED TENDERLOIN</h3>
+          <p class="menu-source">Carman Ranch · 100% regenerative grassfed · 7 oz center cut</p>
+          <p class="menu-desc">Paprika-anchovy butter, celeriac purée, crisp capers.</p>
+          <div class="menu-price-row">
+            <span class="menu-price" aria-label="82 dollars">$82</span>
+          </div>
+        </div>
+      </li>
+
+      <li class="menu-item reveal d4">
+        <div class="menu-media">
+          <video src="media/04-shortrib.mp4" poster="media/04-shortrib.jpg"
+                 autoplay muted loop playsinline preload="metadata"
+                 aria-label="Wagyu Shortrib with nori-butter glaze, slow-motion close-up"></video>
+        </div>
+        <div class="menu-body">
+          <h3 class="menu-cut">WAGYU SHORTRIB</h3>
+          <p class="menu-source">Snake River Farms American Wagyu · 72-hour coal braise</p>
+          <p class="menu-desc">Smoked potato, charred nori butter, wilted pea vine.</p>
+          <div class="menu-price-row">
+            <span class="menu-price" aria-label="68 dollars">$68</span>
+          </div>
+        </div>
+      </li>
+
+      <li class="menu-item reveal d5">
+        <div class="menu-media">
+          <video src="media/05-strip.mp4" poster="media/05-strip.jpg"
+                 autoplay muted loop playsinline preload="metadata"
+                 aria-label="Coal-Roasted Strip with bone marrow, slow-motion close-up"></video>
+        </div>
+        <div class="menu-body">
+          <h3 class="menu-cut">COAL-ROASTED STRIP</h3>
+          <p class="menu-source">Painted Hills prime New York · 14 oz · Coal-roasted whole</p>
+          <p class="menu-desc">Roasted garlic bone marrow, wilted raab, pickled seabeans.</p>
+          <div class="menu-price-row">
+            <span class="menu-price" aria-label="94 dollars">$94</span>
+          </div>
+        </div>
+      </li>
+
+      <li class="menu-item reveal d6">
+        <div class="menu-media">
+          <video src="media/06-tartare.mp4" poster="media/06-tartare.jpg"
+                 autoplay muted loop playsinline preload="metadata"
+                 aria-label="Wagyu Tartare with smoked egg yolk, slow-motion close-up"></video>
+        </div>
+        <div class="menu-body">
+          <h3 class="menu-cut">WAGYU TARTARE</h3>
+          <p class="menu-source">Daily American Wagyu cut · Served chilled</p>
+          <p class="menu-desc">Smoked egg yolk, nori vinaigrette, fried capers, grilled levain.</p>
+          <div class="menu-price-row">
+            <span class="menu-price" aria-label="28 dollars">$28</span>
+          </div>
+        </div>
+      </li>
+
+    </ul>
+
+    <p class="menu-footnote reveal">
+      Menu reflects current ranch availability and changes with the season. &nbsp;
+      Questions: <a href="mailto:hello@cascadeandcoal.com">hello@cascadeandcoal.com</a>
+    </p>
+  </section>
+
+  <!-- ── STORY ─────────────────────────────────────── -->
+  <section id="story" aria-labelledby="story-heading">
+    <div class="story-left reveal">
+      <blockquote class="story-quote" aria-label="The fire is the kitchen.">
+        The fire<br>is the<br>kitchen.
+      </blockquote>
+      <p class="story-quote-sub">
+        Alder, apple &amp; cherry wood.<br>
+        Named ranches. Whole animals.<br>
+        Capitol Hill.
+      </p>
+    </div>
+
+    <div class="story-right reveal d2">
+      <p class="eyebrow" id="story-heading">Our Story</p>
+      <p>
+        At Cascade &amp; Coal, we cook the way the mountains demand —
+        <strong>slow, deliberate, honest.</strong> Our hearth burns alder, apple,
+        and cherry wood sourced from Washington orchards. We age everything
+        in-house. We butcher whole animals. We name every ranch on the menu
+        because the relationship matters more than the cut.
+      </p>
+      <p>
+        Capitol Hill is an unlikely home for a steakhouse. That's exactly why
+        we're here. This neighborhood rewards specificity. We bring ours:
+        <strong>regenerative beef from Carman Ranch in Oregon</strong>, American Wagyu
+        from Snake River Farms in Idaho, wild chanterelles from the Cascades.
+        The fire does the rest.
+      </p>
+      <p>
+        We don't do tableside theatrics. We don't do three-piece suits. We do
+        dry-aged beef and wood smoke in a room that feels like the Pacific
+        Northwest — because it is.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── RESERVE ───────────────────────────────────── -->
+  <section id="reserve" class="section-pad" aria-labelledby="reserve-heading">
+    <div class="reserve-inner">
+      <p class="eyebrow reveal" style="justify-content: center;">Reservations</p>
+      <h2 id="reserve-heading" class="reveal d1">Book Your Table</h2>
+      <p class="sub reveal d2">Dinner service Wednesday through Sunday.<br>Walk-ins welcomed at the bar.</p>
+      <a href="https://resy.com" target="_blank" rel="noopener noreferrer"
+         class="cta-btn reveal d3" aria-label="Reserve a table via Resy (opens in new tab)">
+        Reserve via Resy
+      </a>
+      <p class="reserve-note reveal d4">
+        Parties of 8 or more —
+        <a href="mailto:events@cascadeandcoal.com">contact us directly</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ── LOCATION ──────────────────────────────────── -->
+  <section id="location" aria-labelledby="location-heading">
+    <div class="location-col reveal">
+      <h2 id="location-heading">Find Us</h2>
+      <address class="address-lines">
+        <p>
+          1418 East Pine Street<br>
+          Capitol Hill, Seattle<br>
+          Washington 98122
+        </p>
+      </address>
+      <a class="directions-link"
+         href="https://maps.google.com/?q=1418+East+Pine+Street+Seattle+WA+98122"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Get directions on Google Maps (opens in new tab)">
+        Get Directions →
+      </a>
+    </div>
+
+    <div class="location-col reveal d2">
+      <h3>Hours</h3>
+      <ul class="hours-list" aria-label="Hours of operation">
+        <li class="hours-row">
+          <span class="day">Monday – Tuesday</span>
+          <span class="time">Closed</span>
+        </li>
+        <li class="hours-row">
+          <span class="day">Wednesday – Thursday</span>
+          <span class="time">5 pm – 10 pm</span>
+        </li>
+        <li class="hours-row">
+          <span class="day">Friday – Saturday</span>
+          <span class="time">5 pm – 11 pm</span>
+        </li>
+        <li class="hours-row">
+          <span class="day">Sunday</span>
+          <span class="time">4 pm – 9 pm</span>
+        </li>
+        <li class="hours-row">
+          <span class="day">Bar</span>
+          <span class="time">Walk-ins welcome</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── FAQ (matches FAQPage JSON-LD) ─────────────── -->
+  <section id="faq" class="section-pad" aria-labelledby="faq-heading">
+    <div class="faq-head reveal">
+      <p class="eyebrow">Good to Know</p>
+      <h2 id="faq-heading">Frequently Asked</h2>
+    </div>
+    <div class="faq-list reveal d1">
+      <details class="faq-item">
+        <summary>Do you take reservations?</summary>
+        <p>Yes — reservations are available via Resy, and walk-ins are welcome at the bar. Dinner is served Wednesday through Sunday.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you have gluten-free or dairy-free options?</summary>
+        <p>Yes. The Prime Côte de Boeuf, Grassfed Tenderloin, Wagyu Shortrib and Coal-Roasted Strip are gluten-free as served; the Coal-Roasted Strip is also dairy-free. Use our on-site allergen concierge or ask your server.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Are there vegetarian or vegan dishes?</summary>
+        <p>Cascade &amp; Coal is a wood-fire steakhouse built around named-ranch beef, so there are no vegetarian or vegan mains. Our kitchen can often compose a plate of seasonal, fire-roasted sides on request.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Where are you located and what are your hours?</summary>
+        <p>1418 East Pine Street, Capitol Hill, Seattle, WA 98122. Hours: Wednesday–Thursday 5–10pm, Friday–Saturday 5–11pm, Sunday 4–9pm. Closed Monday and Tuesday.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you host private events or large parties?</summary>
+        <p>Yes — for parties of 8 or more, contact us directly at events@cascadeandcoal.com to arrange private dining.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────────── -->
+  <footer>
+    <span class="footer-wm">Cascade &amp; Coal</span>
+    <span class="footer-copy">© 2025 Cascade &amp; Coal · Capitol Hill, Seattle, WA</span>
+  </footer>
+
+  <!-- ── MENU CONCIERGE ───────────────────────────── -->
+  <button class="chat-fab" id="chatFab" aria-haspopup="dialog" aria-controls="chatPanel"
+          aria-label="Open the menu allergen and dietary assistant">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.5 8.5 8.5 0 0 1-3.9-.9L3 21l1.9-5.6A8.38 8.38 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.38 8.38 0 0 1 21 11.5z"/>
+    </svg>
+    Ask about the menu
+  </button>
+
+  <section class="chat-panel" id="chatPanel" role="dialog" aria-label="Menu allergen and dietary assistant">
+    <header class="chat-head">
+      <div>
+        <h4>Menu Concierge</h4>
+        <p>Allergens &amp; Dietary</p>
+      </div>
+      <button class="chat-close" id="chatClose" aria-label="Close assistant">&times;</button>
+    </header>
+    <div class="chat-log" id="chatLog" aria-live="polite" aria-atomic="false"></div>
+    <div class="chat-chips" id="chatChips"></div>
+    <form class="chat-input" id="chatForm" autocomplete="off">
+      <input id="chatInput" type="text" autocomplete="off"
+             placeholder="e.g. Which dishes are gluten-free?"
+             aria-label="Ask a question about the menu">
+      <button type="submit" aria-label="Send message">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#0C0A09" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+        </svg>
+      </button>
+    </form>
+    <p class="chat-disclaimer">Guidance only — please confirm severe allergies with our team. Our kitchen handles gluten, dairy, egg, fish &amp; soy.</p>
+  </section>
+
+  <script>
+    /* ── NAV SCROLL ──────────────────────────────── */
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 50);
+    }, { passive: true });
+
+    /* ── EMBER PARTICLES ──────────────────────────── */
+    const canvas  = document.getElementById('hero-canvas');
+    const ctx     = canvas.getContext('2d');
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function resize() {
+      canvas.width  = canvas.offsetWidth;
+      canvas.height = canvas.offsetHeight;
+    }
+
+    class Ember {
+      constructor() { this.spawn(); }
+      spawn() {
+        this.x     = Math.random() * canvas.width;
+        this.y     = canvas.height * (0.6 + Math.random() * 0.4);
+        this.vx    = (Math.random() - 0.5) * 0.55;
+        this.vy    = -(Math.random() * 1.1 + 0.35);
+        this.life  = Math.random() * 0.4 + 0.6;
+        this.decay = Math.random() * 0.005 + 0.0025;
+        this.r     = Math.random() * 2.2 + 0.4;
+        this.hue   = Math.random() * 28 + 12;
+      }
+      tick() {
+        this.x   += this.vx + Math.sin(this.y * 0.012) * 0.25;
+        this.y   += this.vy;
+        this.life -= this.decay;
+        if (this.life <= 0 || this.y < -10) this.spawn();
+      }
+      draw() {
+        ctx.save();
+        ctx.globalAlpha  = Math.max(0, this.life) * 0.65;
+        ctx.fillStyle    = `hsl(${this.hue},95%,65%)`;
+        ctx.shadowBlur   = 10;
+        ctx.shadowColor  = `hsl(${this.hue},100%,60%)`;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    if (!reduced) {
+      resize();
+      const embers = Array.from({ length: 60 }, () => {
+        const e = new Ember();
+        e.y    = Math.random() * canvas.height;
+        e.life = Math.random();
+        return e;
+      });
+
+      (function loop() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        embers.forEach(e => { e.tick(); e.draw(); });
+        requestAnimationFrame(loop);
+      })();
+
+      window.addEventListener('resize', () => {
+        resize();
+        embers.forEach(e => e.spawn());
+      }, { passive: true });
+    }
+
+    /* ── MENU VIDEOS: reliable autoplay-in-view ───── */
+    const menuVideos = Array.from(document.querySelectorAll('.menu-media video'));
+
+    if (reduced) {
+      // Reduced motion: hold on the poster, never play.
+      menuVideos.forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
+    } else if (menuVideos.length) {
+      const tryPlay = v => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+      const inView = v => {
+        const r = v.getBoundingClientRect();
+        return r.top < window.innerHeight && r.bottom > 0;
+      };
+
+      // Play each clip when it scrolls into view; pause it when it leaves.
+      const vidObserver = new IntersectionObserver(entries => {
+        entries.forEach(e => e.isIntersecting ? tryPlay(e.target) : e.target.pause());
+      }, { threshold: 0.2 });
+      menuVideos.forEach(v => vidObserver.observe(v));
+
+      // Belt-and-suspenders: if the autoplay policy blocked any, the first
+      // user gesture kicks every in-view clip back to life.
+      const kick = () => menuVideos.forEach(v => { if (v.paused && inView(v)) tryPlay(v); });
+      window.addEventListener('touchstart', kick, { once: true, passive: true });
+      window.addEventListener('click', kick, { once: true });
+      window.addEventListener('scroll', kick, { once: true, passive: true });
+    }
+
+    /* ── SCROLL REVEAL ────────────────────────────── */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -36px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* ── MENU CONCIERGE ───────────────────────────── */
+    (function () {
+      // Curated, dish-by-dish allergen data (derived from each plate's real
+      // composition). Deterministic by design — never guess on allergens.
+      const DISHES = [
+        { id:'bavette', name:'Cascade Bavette', price:'$72',
+          kw:['bavette'],
+          desc:'Snake River Farms American Wagyu, nettle salsa verde, charred shallot, bone marrow jus, Sea Wolf sourdough.',
+          contains:['gluten','fish'], free:['dairy','egg','shellfish','nuts','sesame','soy'],
+          note:'The Sea Wolf sourdough contains gluten, and the salsa verde is finished with anchovy (fish). Ask for it without the bread to make it gluten-free.' },
+        { id:'cote', name:'Prime Côte de Boeuf', price:'$185',
+          kw:['cote','côte','boeuf','de boeuf'],
+          desc:'Columbia Valley prime, 28-day dry-aged, chanterelle duxelles, pickled rhubarb, sunchoke gratin. For two.',
+          contains:['dairy'], free:['gluten','egg','fish','shellfish','nuts','sesame','soy'],
+          note:'The chanterelle duxelles and sunchoke gratin are built on butter and cream (dairy). Naturally gluten-free as served.' },
+        { id:'tenderloin', name:'Grassfed Tenderloin', price:'$82',
+          kw:['tenderloin','filet','fillet'],
+          desc:'Carman Ranch regenerative grassfed, paprika-anchovy butter, celeriac purée, crisp capers.',
+          contains:['dairy','fish'], free:['gluten','egg','shellfish','nuts','sesame','soy'],
+          note:'The paprika-anchovy butter carries both dairy and fish (anchovy), and the celeriac purée is finished with butter. Naturally gluten-free.' },
+        { id:'shortrib', name:'Wagyu Shortrib', price:'$68',
+          kw:['shortrib','short rib','short-rib','rib'],
+          desc:'Snake River Farms Wagyu, 72-hour coal braise, smoked potato, charred nori butter, wilted pea vine.',
+          contains:['dairy','soy'], free:['gluten','egg','fish','shellfish','nuts','sesame'],
+          note:'The nori butter contains dairy, and the braise is built on a soy-tamari base. Can be served gluten-free on request.' },
+        { id:'strip', name:'Coal-Roasted Strip', price:'$94',
+          kw:['strip','new york','ny strip'],
+          desc:'Painted Hills prime New York, roasted garlic bone marrow, wilted raab, pickled seabeans.',
+          contains:[], free:['gluten','dairy','egg','fish','shellfish','nuts','sesame','soy'],
+          note:'Our cleanest plate — free of gluten, dairy, egg and the major allergens exactly as served.' },
+        { id:'tartare', name:'Wagyu Tartare', price:'$28',
+          kw:['tartare','tartar'],
+          desc:'Daily American Wagyu, smoked egg yolk, nori vinaigrette, fried capers, grilled levain. Served raw.',
+          contains:['egg','gluten','soy'], free:['dairy','fish','shellfish','nuts','sesame'],
+          note:'Contains raw egg yolk and a wheat levain (gluten); the nori vinaigrette uses soy. Served raw — not advised during pregnancy.' },
+      ];
+
+      const ALLERGEN_WORDS = {
+        gluten:'gluten', wheat:'gluten', bread:'gluten', sourdough:'gluten', levain:'gluten',
+        dairy:'dairy', milk:'dairy', lactose:'dairy', cheese:'dairy', butter:'dairy', cream:'dairy',
+        egg:'egg', eggs:'egg',
+        fish:'fish', anchovy:'fish', anchovies:'fish',
+        shellfish:'shellfish', shrimp:'shellfish', prawn:'shellfish', crab:'shellfish', lobster:'shellfish',
+        nut:'nuts', nuts:'nuts', peanut:'nuts', almond:'nuts', walnut:'nuts',
+        sesame:'sesame', tahini:'sesame',
+        soy:'soy', soya:'soy', tamari:'soy', soybean:'soy'
+      };
+      const LABELS = { gluten:'Gluten', dairy:'Dairy', egg:'Egg', fish:'Fish', shellfish:'Shellfish', nuts:'Tree Nuts', sesame:'Sesame', soy:'Soy' };
+
+      const names  = arr => arr.map(d => d.name).join(', ');
+      const tags   = arr => arr.map(a => `<span class="tag warn">${LABELS[a]}</span>`).join('');
+      const card   = d => `<strong>${d.name}</strong> · ${d.price}<br>${d.desc}<br>${d.contains.length ? 'Contains: ' + tags(d.contains) : '<span class="tag safe">No major allergens</span>'}<br><em>${d.note}</em>`;
+
+      const WELCOME = `Hi — I'm the Cascade &amp; Coal menu concierge. Ask me what's in any dish, or name an allergy or diet (gluten-free, dairy-free, nut allergy, vegetarian…) and I'll point you to safe choices.<br><br>⚠ For severe allergies, please confirm directly with our team.`;
+
+      function respond(raw) {
+        const q = ' ' + raw.toLowerCase().replace(/[^a-z0-9\s']/g, ' ').replace(/\s+/g, ' ') + ' ';
+
+        if (q.trim().split(' ').length <= 3 && /\b(hi|hey|hello|help|menu|start|what)\b/.test(q) && !/gluten|dairy|nut|egg|fish|soy|vegan|veg/.test(q))
+          return /\bmenu\b/.test(q)
+            ? DISHES.map(d => `<strong>${d.name}</strong> · ${d.price}${d.contains.length ? ' — ' + tags(d.contains) : ' — <span class="tag safe">clean</span>'}`).join('<br>')
+            : WELCOME;
+
+        const dishHit = DISHES.filter(d => d.kw.some(k => q.includes(' ' + k + ' ') || q.includes(' ' + k) || q.includes(k + ' ')));
+        const algSet  = [...new Set(Object.keys(ALLERGEN_WORDS).filter(k => new RegExp('\\b' + k).test(q)).map(k => ALLERGEN_WORDS[k]))];
+
+        const vegan = /\bvegan\b/.test(q);
+        const veg   = /\b(vegetarian|veggie|meat ?free|plant ?based|plant)\b/.test(q);
+        const gf    = /\b(gluten ?free|coeliac|celiac)\b/.test(q) || (algSet.length === 1 && algSet[0] === 'gluten' && /free|without|no |avoid|safe|can i/.test(q));
+        const df    = /\b(dairy ?free|lactose ?free|without dairy|no dairy)\b/.test(q);
+        const kp    = /\b(keto|paleo|carnivore|low ?carb)\b/.test(q);
+
+        // Dish + allergen → direct yes/no
+        if (dishHit.length === 1 && algSet.length) {
+          const d = dishHit[0], a = algSet[0];
+          return d.contains.includes(a)
+            ? `⚠ The <strong>${d.name}</strong> <strong>does contain</strong> <span class="tag warn">${LABELS[a]}</span> — not safe for a ${LABELS[a].toLowerCase()} allergy as served.<br><em>${d.note}</em>`
+            : `✓ The <strong>${d.name}</strong> is <span class="tag safe">${LABELS[a]}-free</span> as served.<br><em>${d.note}</em>`;
+        }
+        if (dishHit.length === 1 && !gf && !df) return card(dishHit[0]);
+        if (dishHit.length > 1) return dishHit.map(card).join('<hr>');
+
+        if (vegan || veg)
+          return `Cascade &amp; Coal is a wood-fire <em>steakhouse</em> — every signature plate is built on named-ranch beef, so there are no vegetarian or vegan mains on the current menu. Our kitchen can often compose a plate of seasonal, fire-roasted sides — email <strong>hello@cascadeandcoal.com</strong> and we'll look after you.`;
+
+        if (gf) {
+          const free = DISHES.filter(d => d.free.includes('gluten'));
+          return `<strong>Gluten-free</strong> as served: ${names(free)}.<br>The <strong>Bavette</strong> can also be served without its sourdough to make it gluten-free; the <strong>Tartare</strong> contains a wheat levain.<br><em>⚠ For coeliac diners, flag it and we'll guard against cross-contact.</em>`;
+        }
+        if (df) {
+          const free = DISHES.filter(d => d.free.includes('dairy'));
+          const not  = DISHES.filter(d => d.contains.includes('dairy'));
+          return `<strong>Dairy-free</strong> as served: ${names(free)}.<br>Contains dairy: ${names(not)}.`;
+        }
+        if (kp)
+          return `Nearly everything fits a keto / paleo plate — they're all wood-fired beef with no grains or sugar in the cut itself. The <strong>Coal-Roasted Strip</strong> and <strong>Côte de Boeuf</strong> are the cleanest (no bread or starch on the plate).`;
+
+        if (algSet.length) {
+          return algSet.map(a => {
+            const has  = DISHES.filter(d => d.contains.includes(a));
+            const free = DISHES.filter(d => d.free.includes(a));
+            return has.length
+              ? `<strong>${LABELS[a]}</strong> is in: ${names(has)}.<br><span class="tag safe">${LABELS[a]}-free</span> ${names(free)}.`
+              : `None of our six dishes contain <strong>${LABELS[a]}</strong>. ✓`;
+          }).join('<br><br>');
+        }
+
+        return `I can tell you what's in any of our six dishes, or check it against an allergy or diet. Try “<em>Is the tartare gluten-free?</em>”, “<em>dairy-free options</em>”, or tap a suggestion below.`;
+      }
+
+      // ── UI wiring ──
+      const fab = document.getElementById('chatFab');
+      const panel = document.getElementById('chatPanel');
+      const closeBtn = document.getElementById('chatClose');
+      const log = document.getElementById('chatLog');
+      const form = document.getElementById('chatForm');
+      const input = document.getElementById('chatInput');
+      const chipBox = document.getElementById('chatChips');
+      const CHIPS = ['Gluten-free options', 'Dairy-free options', 'Vegetarian?', 'Which have dairy?', 'Show full menu'];
+
+      function add(html, who) {
+        const el = document.createElement('div');
+        el.className = 'msg ' + who;
+        el.innerHTML = html;
+        log.appendChild(el);
+        log.scrollTop = log.scrollHeight;
+      }
+      function ask(text) {
+        add(text.replace(/</g, '&lt;'), 'user');
+        setTimeout(() => add(respond(text), 'bot'), 220);
+      }
+
+      CHIPS.forEach(c => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'chip'; b.textContent = c;
+        b.addEventListener('click', () => ask(c));
+        chipBox.appendChild(b);
+      });
+
+      let greeted = false;
+      function openChat() {
+        panel.classList.add('open');
+        fab.classList.add('hidden');
+        if (!greeted) { add(WELCOME, 'bot'); greeted = true; }
+        setTimeout(() => input.focus(), 380);
+      }
+      function closeChat() { panel.classList.remove('open'); fab.classList.remove('hidden'); fab.focus(); }
+
+      fab.addEventListener('click', openChat);
+      closeBtn.addEventListener('click', closeChat);
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && panel.classList.contains('open')) closeChat(); });
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        const v = input.value.trim();
+        if (!v) return;
+        ask(v);
+        input.value = '';
+      });
+    })();
+  </script>
+</body>
+</html>
